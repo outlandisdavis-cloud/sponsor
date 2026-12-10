@@ -1,0 +1,17 @@
+{
+  "name": "@sponsor/api-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed, coordinate-free client for the Sponsor API.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@sponsor/api": "0.1.0",
+    "@sponsor/llm-gateway": "0.1.0"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

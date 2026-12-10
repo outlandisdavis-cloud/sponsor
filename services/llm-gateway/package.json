@@ -1,0 +1,16 @@
+{
+  "name": "@sponsor/llm-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Guardrailed LLM gateway: consent, redaction, deterministic crisis short-circuit, output filtering.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@sponsor/domain": "0.1.0"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

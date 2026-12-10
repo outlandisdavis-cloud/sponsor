@@ -1,0 +1,13 @@
+{
+  "name": "@sponsor/e2ee",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AES-256-GCM envelope for health content. The server only ever sees base64 ciphertext.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

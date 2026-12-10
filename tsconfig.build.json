@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rewriteRelativeImportExtensions": true,
+    "outDir": "build/mobile",
+    "rootDir": ".",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node"]
+  },
+  "include": ["apps/mobile/src/**/*.ts", "packages/**/*.ts"],
+  "exclude": ["node_modules", "build", "apps/mobile/test", "packages/*/test"]
+}

@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - name: Typecheck (strict, erasable-syntax-only)
+        run: npm run typecheck
+      - name: Tests (safety core + services + mobile app logic)
+        run: npm test
+      - name: Mobile build (zero-dependency PWA)
+        run: npm run build:mobile

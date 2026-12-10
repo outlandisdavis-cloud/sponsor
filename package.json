@@ -1,0 +1,25 @@
+{
+  "name": "sponsor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sponsor — AI recovery aide. Local-first, privacy-first.",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.ts services/*/test/*.test.ts apps/*/test/*.test.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p apps/mobile",
+    "build:mobile": "node scripts/build-mobile.mjs",
+    "dev:api": "node services/api/src/dev.ts",
+    "dev": "npm run build:mobile && node services/api/src/dev.ts",
+    "test:e2e": "node scripts/e2e-mobile.mjs",
+    "test:e2e:sync": "node scripts/e2e-sync.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

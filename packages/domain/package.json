@@ -1,0 +1,16 @@
+{
+  "name": "@sponsor/domain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pure domain logic: crisis screening, streak policy, plan engine.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@sponsor/location-core": "0.1.0"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

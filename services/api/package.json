@@ -1,0 +1,18 @@
+{
+  "name": "@sponsor/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Thin, privacy-first sync API: auth, rate limits, validation, no coordinates.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@sponsor/domain": "0.1.0",
+    "@sponsor/llm-gateway": "0.1.0"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "dev": "node src/dev.ts"
+  }
+}

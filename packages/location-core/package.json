@@ -1,0 +1,13 @@
+{
+  "name": "@sponsor/location-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pure, platform-agnostic geofence state machine for Sponsor.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test test/monitor.test.ts"
+  }
+}

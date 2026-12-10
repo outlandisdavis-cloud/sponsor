@@ -1,0 +1,17 @@
+{
+  "name": "@sponsor/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first, offline-first, installable PWA. Zero runtime dependencies; reuses the shared safety core.",
+  "scripts": {
+    "test": "node --test test/",
+    "build": "node ../../scripts/build-mobile.mjs"
+  },
+  "dependencies": {
+    "@sponsor/api-client": "0.1.0",
+    "@sponsor/domain": "0.1.0",
+    "@sponsor/e2ee": "0.1.0",
+    "@sponsor/location-core": "0.1.0"
+  }
+}
