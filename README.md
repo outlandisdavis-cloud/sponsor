@@ -27,6 +27,12 @@ become a phone call to a real person).
 | [07 — Review of the Deep Dive](docs/07-deep-dive-review.md) | Line-level review of Modules 1–3: blockers, bugs, schema and tone fixes |
 | [08 — Mobile-first Implementation](docs/08-mobile-first.md) | The shipped mobile app: PWA-first rationale, safety properties, mobile-runtime fixes, limitations |
 
+## PWA (earlier prototype)
+
+The original Sponsor PWA (React + Vite, on-device AI, encrypted storage) lives in
+[`legacy/pwa`](legacy/pwa). It was merged from
+[sponsor-pwa](https://github.com/outlandisdavis-cloud/sponsor-pwa) with its full git history.
+
 ## Code
 
 | Path | What it is |
